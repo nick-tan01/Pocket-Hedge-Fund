@@ -5336,6 +5336,14 @@
       "spy_price": 696.18,
       "qqq_price": 648.9,
       "mtum_price": 64.28
+    },
+    {
+      "ts": "2026-12-17T17:00:32.724433+00:00",
+      "portfolio_value": 91312.11,
+      "cash": -3246.75,
+      "spy_price": 715.61,
+      "qqq_price": 663.14,
+      "mtum_price": 66.39
     }
   ],
   "trades": [
@@ -77582,6 +77590,21 @@
       "slot": "v2-2026-12-17T14:05",
       "started_at": "2026-12-17T14:06:17.899213+00:00",
       "github_run_id": "50071280909",
+      "v2_rebalanced": false,
+      "v2_signal": "residual",
+      "v2_top_k": 25
+    },
+    {
+      "ts": "2026-12-17T17:00:33.439918+00:00",
+      "run_type": "v2",
+      "candidates": [],
+      "trades_executed": 0,
+      "skipped_reason": "Portfolio drawdown 13.2% from peak $105,138 exceeds limit",
+      "reason": "scheduled",
+      "strategy": "v2",
+      "slot": "v2-2026-12-17T17:00",
+      "started_at": "2026-12-17T17:00:33.407415+00:00",
+      "github_run_id": "50108023233",
       "v2_rebalanced": false,
       "v2_signal": "residual",
       "v2_top_k": 25
@@ -177667,90 +177690,90 @@
     }
   ],
   "v2_benchmark": {
-    "computed_at": "2026-12-17T14:06:17.666070+00:00",
+    "computed_at": "2026-12-17T17:00:33.187604+00:00",
     "era_start": "2026-10-12T14:07:09.839357+00:00",
     "min_days": 20,
     "rf": 0.0,
     "method": "OLS on daily returns (last snapshot per ET trading day, v2 era); alpha/excess annualized x252; 95% CI uses Student-t",
     "status": "ok",
     "n_days": 48,
-    "fund_return_pct": -9.01,
+    "fund_return_pct": -8.24,
     "vs": {
       "SPY": {
         "n": 48,
-        "beta": 0.885,
-        "alpha_ann_pct": 2.86,
-        "alpha_t": 0.08,
+        "beta": 0.846,
+        "alpha_ann_pct": -7.19,
+        "alpha_t": -0.2,
         "alpha_ci95_pct": [
-          -68.49,
-          74.2
+          -79.28,
+          64.89
         ],
-        "r2": 0.631,
-        "information_ratio": 0.61,
-        "excess_ann_pct": 9.29,
-        "tracking_error_ann_pct": 15.33,
+        "r2": 0.624,
+        "information_ratio": -0.05,
+        "excess_ann_pct": -0.86,
+        "tracking_error_ann_pct": 15.78,
         "start": "2026-10-12",
         "end": "2026-12-17",
-        "fund_return_pct": -9.01,
-        "bench_return_pct": -10.51,
-        "excess_return_pct": 1.5
+        "fund_return_pct": -8.24,
+        "bench_return_pct": -8.01,
+        "excess_return_pct": -0.22
       },
       "QQQ": {
         "n": 48,
-        "beta": 0.58,
-        "alpha_ann_pct": -7.47,
-        "alpha_t": -0.21,
+        "beta": 0.567,
+        "alpha_ann_pct": -10.48,
+        "alpha_t": -0.3,
         "alpha_ci95_pct": [
-          -78.65,
-          63.71
+          -81.99,
+          61.03
         ],
         "r2": 0.629,
-        "information_ratio": 1.0,
-        "excess_ann_pct": 20.79,
-        "tracking_error_ann_pct": 20.82,
+        "information_ratio": 0.63,
+        "excess_ann_pct": 13.59,
+        "tracking_error_ann_pct": 21.51,
         "start": "2026-10-12",
         "end": "2026-12-17",
-        "fund_return_pct": -9.01,
-        "bench_return_pct": -12.99,
-        "excess_return_pct": 3.98
+        "fund_return_pct": -8.24,
+        "bench_return_pct": -11.08,
+        "excess_return_pct": 2.85
       },
       "MTUM": {
         "n": 48,
         "beta": 0.08,
-        "alpha_ann_pct": -9.56,
-        "alpha_t": -0.2,
+        "alpha_ann_pct": -6.13,
+        "alpha_t": -0.13,
         "alpha_ci95_pct": [
-          -105.76,
-          86.63
+          -102.7,
+          90.44
         ],
-        "r2": 0.33,
-        "information_ratio": 2.51,
-        "excess_ann_pct": 417.17,
-        "tracking_error_ann_pct": 166.35,
+        "r2": 0.333,
+        "information_ratio": 2.43,
+        "excess_ann_pct": 404.44,
+        "tracking_error_ann_pct": 166.55,
         "start": "2026-10-12",
         "end": "2026-12-17",
-        "fund_return_pct": -9.01,
-        "bench_return_pct": -79.6,
-        "excess_return_pct": 70.58
+        "fund_return_pct": -8.24,
+        "bench_return_pct": -78.93,
+        "excess_return_pct": 70.69
       },
       "EW_UNIVERSE": {
-        "n": 46,
-        "beta": 0.82,
-        "alpha_ann_pct": -15.87,
-        "alpha_t": -0.39,
+        "n": 47,
+        "beta": 0.805,
+        "alpha_ann_pct": -19.48,
+        "alpha_t": -0.49,
         "alpha_ci95_pct": [
-          -98.52,
-          66.78
+          -100.24,
+          61.28
         ],
-        "r2": 0.541,
-        "information_ratio": -0.47,
-        "excess_ann_pct": -8.31,
-        "tracking_error_ann_pct": 17.69,
+        "r2": 0.545,
+        "information_ratio": -0.78,
+        "excess_ann_pct": -13.82,
+        "tracking_error_ann_pct": 17.66,
         "start": "2026-10-12",
-        "end": "2026-12-16",
-        "fund_return_pct": -9.29,
-        "bench_return_pct": -7.8,
-        "excess_return_pct": -1.49
+        "end": "2026-12-17",
+        "fund_return_pct": -8.24,
+        "bench_return_pct": -5.75,
+        "excess_return_pct": -2.49
       }
     }
   }

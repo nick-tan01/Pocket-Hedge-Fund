@@ -5520,6 +5520,14 @@
       "spy_price": 740.08,
       "qqq_price": 679.83,
       "mtum_price": 67.28
+    },
+    {
+      "ts": "2026-12-25T17:01:16.983845+00:00",
+      "portfolio_value": 94664.93,
+      "cash": -3246.75,
+      "spy_price": 740.08,
+      "qqq_price": 679.83,
+      "mtum_price": 67.28
     }
   ],
   "trades": [
@@ -77946,6 +77954,21 @@
       "slot": "v2-2026-12-25T14:05",
       "started_at": "2026-12-25T14:06:01.610237+00:00",
       "github_run_id": "51796882724",
+      "v2_rebalanced": false,
+      "v2_signal": "residual",
+      "v2_top_k": 25
+    },
+    {
+      "ts": "2026-12-25T17:01:17.845872+00:00",
+      "run_type": "v2",
+      "candidates": [],
+      "trades_executed": 0,
+      "skipped_reason": "market_closed",
+      "reason": "external_dispatch",
+      "strategy": "v2",
+      "slot": "v2-2026-12-25T17:00",
+      "started_at": "2026-12-25T17:01:17.807557+00:00",
+      "github_run_id": "51818520412",
       "v2_rebalanced": false,
       "v2_signal": "residual",
       "v2_top_k": 25
@@ -177956,7 +177979,7 @@
     }
   ],
   "v2_benchmark": {
-    "computed_at": "2026-12-25T14:06:01.383269+00:00",
+    "computed_at": "2026-12-25T17:01:17.580180+00:00",
     "era_start": "2026-10-12T14:07:09.839357+00:00",
     "min_days": 20,
     "rf": 0.0,
